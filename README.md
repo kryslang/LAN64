@@ -24,11 +24,21 @@ In arithmetic operations the bits are cut to fit in 64-bits, if an overflow woul
 
 ### Dependencies
 
-* It will use SDL2 for display.
+* It only uses the C standard library.
+
+### Building
+
+```
+gcc ase.c -o ase
+gcc LAN64.c -o LAN64
+```
+
 
 ### Executing program
 
-* idk yet
+* there are two parts, the asembler (for now just writes a constant test program) and the emulator
 ```
-idk yet
+./ase pro # writes the program to "pro"
+
+./LAN64 pro # executes the program in "pro"
 ```
